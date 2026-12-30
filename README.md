@@ -126,11 +126,20 @@ Thank you for helping us spread awareness of local ministry opportunities throug
 
 **Discover More About Plainclothes Ministries**
 
-- [Mission Discovery — Discover our ministry and how to participate.](https://github.com/cbueker-it/plainclothes-ministries-mission-discovery)
-- [Vision & Mission — Our identity, calling and objectives.](https://github.com/cbueker-it/plainclothes-ministries-vision-mission)
-- [Outreach Methodology — Our outreach practices and financial accountability.](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology)
-- [Foundations of Biblical Theology — Our biblical and theological understanding.](https://github.com/cbueker-it/foundations-of-biblical-theology)
-- [GiveSendGo — Financial support, prayer and ministry updates.](https://www.givesendgo.com/plainclothes-ministries)
+- Discover our ministry and how to participate.
+  - [Plainclothes Ministries — Mission Discovery](https://github.com/cbueker-it/plainclothes-ministries-mission-discovery)
+
+- Learn more about our identity, calling, vision and objectives.
+  - [Plainclothes Ministries — Vision & Mission](https://github.com/cbueker-it/plainclothes-ministries-vision-mission)
+
+- Explore our outreach practices, evangelism methodologies and financial accountability.
+  - [Plainclothes Ministries — Outreach Methodology](https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology)
+
+- Learn more about our biblical understanding and theological foundations.
+  - [Foundations of Biblical Theology](https://github.com/cbueker-it/foundations-of-biblical-theology)
+
+- Financially support our ministry, share our campaign, pray for us or follow our ministry updates.
+  - [GiveSendGo — Plainclothes Ministries](https://www.givesendgo.com/plainclothes-ministries)
 
 ---
 
