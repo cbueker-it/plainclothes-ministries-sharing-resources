@@ -10,8 +10,6 @@ We've created ready-to-share social media graphics, printable Gospel tracts, com
 
 - [Two Ways to Share Our Mission Online](#share-online)
 - [1. Social Media Promotional Graphic](#social-media-graphic)
-- [Printable Community Sharing Resources](#printable-resources)
-- [Printing Instructions](#printing-instructions)
 - [2. Gospel Tracts — Printable Christian Literature](#gospel-tracts)
 - [3. Mission Discovery Connection Cards](#mission-discovery-cards)
 - [4. Financial Support Connection Cards](#financial-support-cards)
